@@ -1,0 +1,54 @@
+# Week 8 – Implementing Scaled Dot-Product and Multi-Head Attention
+
+## Introduction
+
+In this experiment, we worked on understanding and implementing attention mechanisms used in Large Language Models. We implemented two important types of attention called Scaled Dot-Product Attention and Multi-Head Attention using Python and PyTorch. The main purpose of this experiment was to understand how Query, Key, and Value are used to calculate attention and how multiple attention heads help a model understand input information in different ways.
+
+## Tools and Technologies
+
+- Python
+- PyTorch
+- Visual Studio Code / Jupyter Notebook
+- Math Library
+- Torch Neural Network Module
+
+## Experiment Description
+
+First, we imported the required libraries, including PyTorch, Math, and Torch Neural Network. Then we created a function for Scaled Dot-Product Attention. In this function, we calculated the similarity between Query and Key by multiplying them together. After that, we divided the scores by the square root of the key dimension to scale the values.
+
+Next, we applied the softmax function to convert the scores into attention weights. These attention weights were multiplied with the Value to generate the final output. We also included an optional causal masking feature to prevent the model from looking at future tokens.
+
+After completing Scaled Dot-Product Attention, we implemented Multi-Head Attention using a Python class. We created separate linear layers for Query, Key, and Value and divided the input into multiple attention heads. Each head performed attention calculations separately. Finally, all the attention heads were combined and passed through a final linear layer to generate the output.
+
+## Execution Steps
+
+1. Imported the required Python libraries.
+2. Created a function for Scaled Dot-Product Attention.
+3. Generated random Query, Key, and Value tensors.
+4. Calculated the attention scores using matrix multiplication.
+5. Divided the scores by the square root of the key dimension.
+6. Applied the softmax function to calculate attention weights.
+7. Multiplied attention weights with the Value tensor.
+8. Implemented causal masking as an optional feature.
+9. Created a Multi-Head Attention class using PyTorch.
+10. Divided the input into multiple attention heads.
+11. Combined all attention heads into a single output.
+12. Executed the program and displayed the output shapes and attention weights.
+
+## Output
+
+After running the program, the output displayed the Query, Key, and Value tensor shapes along with the calculated attention weights and attention output.
+
+For Scaled Dot-Product Attention, the output shape was (1, 3, 4).
+
+For Multi-Head Attention, we used an embedding dimension of 8 and 2 attention heads. The input shape was (1, 3, 8), and the attention weights shape was (1, 2, 3, 3). The final output shape was (1, 3, 8).
+
+## Result
+
+The experiment was completed successfully using Python and PyTorch. We learned how to calculate attention scores, generate attention weights, apply causal masking, and implement Multi-Head Attention. We also understood how multiple attention heads work together to process input information.
+
+## Conclusion
+
+Through this experiment, we understood the basic working of attention mechanisms used in Large Language Models. We learned how Query, Key, and Value are used to calculate attention and how the softmax function helps generate attention weights. We also understood how Multi-Head Attention allows a model to focus on different parts of the input at the same time. This practical helped us understand the basic concepts behind the attention mechanism used in Transformer models.
+
+**Release Version:** v0.1 – Initial Attention Implementation
